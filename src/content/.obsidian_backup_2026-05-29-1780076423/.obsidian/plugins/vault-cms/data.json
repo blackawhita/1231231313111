@@ -1,0 +1,51 @@
+{
+  "projectRoot": "",
+  "configFilePath": "",
+  "contentTypes": [],
+  "frontmatterProperties": {},
+  "attachmentHandlingMode": "subfolder",
+  "preset": "vanilla",
+  "presetName": "chiri",
+  "presetsRepo": "davidvkimball/vaultcms-presets",
+  "enableEditingToolbar": false,
+  "enableExtendedFileTypes": false,
+  "enabledPlugins": [],
+  "disabledPlugins": [],
+  "theme": "",
+  "basesCMSConfig": {
+    "views": []
+  },
+  "astroComposerConfig": {
+    "customContentTypes": [],
+    "defaultTemplate": "",
+    "configFilePath": "",
+    "terminalProjectRootPath": ""
+  },
+  "seoConfig": {
+    "titleProperty": "title",
+    "scanDirectories": "",
+    "useFilenameAsTitle": false,
+    "useFilenameAsSlug": true,
+    "enableMDXSupport": false
+  },
+  "propertyOverFileName": {
+    "propertyKey": "title"
+  },
+  "imageManager": {},
+  "homeBase": {},
+  "explorerFocus": {},
+  "ignoreConfig": {
+    "gitIgnoreConfigured": false,
+    "viteIgnoreConfigured": false
+  },
+  "gitConfig": {
+    "enabled": false,
+    "isPrivate": true,
+    "branchName": "main",
+    "autoConfigureObsidianGit": true
+  },
+  "deploymentPlatform": "",
+  "resolvePublicImages": false,
+  "runWizardOnStartup": true,
+  "wizardCompleted": false
+}
