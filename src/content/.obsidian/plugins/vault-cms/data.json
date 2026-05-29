@@ -3,6 +3,14 @@
   "configFilePath": "../../astro.config.mjs",
   "contentTypes": [
     {
+      "id": "content-type-1780077953348-55mkoi503",
+      "name": "About",
+      "folder": "about",
+      "fileOrganization": "file",
+      "enabled": true,
+      "indexFileName": "index"
+    },
+    {
       "id": "content-type-1773432108940-dman1akpr",
       "name": "Posts",
       "folder": "post",
@@ -10,6 +18,22 @@
       "enabled": true,
       "indexFileName": "index",
       "linkBasePath": "/blog/"
+    },
+    {
+      "id": "content-type-1780077953348-530i0ig2d",
+      "name": "Posts",
+      "folder": "posts",
+      "fileOrganization": "file",
+      "enabled": true,
+      "indexFileName": "index"
+    },
+    {
+      "id": "content-type-1780077953348-wntfwp0kc",
+      "name": "Src",
+      "folder": "src",
+      "fileOrganization": "file",
+      "enabled": true,
+      "indexFileName": "index"
     }
   ],
   "frontmatterProperties": {
@@ -20,7 +44,22 @@
       "tagsProperty": "tags",
       "draftLogic": "true-draft",
       "hasDraftStatus": true,
-      "template": "---\ntitle: \"{{title}}\"\ndescription: \"\"\ntags: []\npubDate: {{date}}\n---\n"
+      "template": "---\ntitle: \"{{title}}\"\npubDate: {{date}}\ndescription: \"\"\ntags: []\n---\n"
+    },
+    "content-type-1780077953348-55mkoi503": {
+      "titleProperty": "title",
+      "hasDraftStatus": false,
+      "template": "---\ntitle: \"{{title}}\"\n---\n"
+    },
+    "content-type-1780077953348-530i0ig2d": {
+      "titleProperty": "title",
+      "dateProperty": "pubDate",
+      "hasDraftStatus": true,
+      "template": "---\ntitle: \"{{title}}\"\npubDate: {{date}}\n---\n"
+    },
+    "content-type-1780077953348-wntfwp0kc": {
+      "hasDraftStatus": true,
+      "template": "---\n---\n"
     }
   },
   "attachmentHandlingMode": "subfolder",
@@ -43,7 +82,8 @@
     "file-name-history",
     "settings-search",
     "tag-wrangler",
-    "zenmode"
+    "zenmode",
+    "omnisearch"
   ],
   "disabledPlugins": [],
   "theme": "",

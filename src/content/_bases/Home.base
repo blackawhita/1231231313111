@@ -47,6 +47,26 @@ properties:
 
 views:
   - type: cms
+    name: "About"
+    filters:
+      and:
+        - file.folder.startsWith("about")
+    sort:
+      - property: file.ctime
+        direction: DESC
+    imageFormat: "cover"
+    showDate: true
+    customizeNewButton: true
+    newNoteLocation: "about"
+    fallbackToEmbeds: "if-empty"
+    propertyDisplay1: file.fullname
+    showTextPreview: true
+    propertyLabels: "above"
+    titleProperty: note.title
+    dateProperty: file.ctime
+    showTags: false
+    showDraftStatus: false
+  - type: cms
     name: "Posts"
     filters:
       and:
@@ -70,6 +90,52 @@ views:
     showDraftStatus: true
     draftStatusUseFilenamePrefix: false
     draftStatusProperty: note.draft
+  - type: cms
+    name: "Posts"
+    filters:
+      and:
+        - file.folder.startsWith("post")
+    sort:
+      - property: pubDate
+        direction: DESC
+    imageFormat: "cover"
+    showDate: true
+    customizeNewButton: true
+    newNoteLocation: "post"
+    fallbackToEmbeds: "if-empty"
+    propertyDisplay1: file.fullname
+    showTextPreview: true
+    propertyLabels: "above"
+    titleProperty: note.title
+    dateProperty: note.pubDate
+    descriptionProperty: note.description
+    showTags: true
+    tagsProperty: note.tags
+    showDraftStatus: true
+    draftStatusUseFilenamePrefix: false
+    draftStatusProperty: note.draft
+  - type: cms
+    name: "Src"
+    filters:
+      and:
+        - file.folder.startsWith("src")
+    sort:
+      - property: file.ctime
+        direction: DESC
+    imageFormat: "cover"
+    showDate: true
+    customizeNewButton: true
+    newNoteLocation: "src"
+    fallbackToEmbeds: "if-empty"
+    propertyDisplay1: file.fullname
+    showTextPreview: true
+    propertyLabels: "above"
+    titleProperty: file.fullname
+    titlePropertyNested: file.fullname
+    dateProperty: file.ctime
+    showTags: false
+    showDraftStatus: true
+    draftStatusUseFilenamePrefix: true
   - type: cms
     name: "Vault CMS Guide"
     filters:
